@@ -1,10 +1,10 @@
 {
   "pack": {
     "min_format": 15,
-    "max_format": 102,
+    "max_format": 104,
     "description": "The updated classic default look and feel of Minecraft",
     "pack_format": 15,
-    "supported_formats": [15,102]
+    "supported_formats": [15,104]
   },
   "overlays": {
     "entries": [
